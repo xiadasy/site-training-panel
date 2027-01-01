@@ -1,104 +1,4 @@
 {
-  "2026-11-23": [
-    {
-      "type": "轻松恢复4可休",
-      "plan": 4.0,
-      "title": "11/23 轻松恢复4可休",
-      "workout_id": 1770416003
-    },
-    {
-      "type": "上马B组6×1200｜走90秒",
-      "plan": 12.0,
-      "title": "11/24 上马B组 1200x6｜走90秒",
-      "workout_id": 1771620151,
-      "status": "camp_B_workout_scheduled_check_recovery",
-      "plan_is_budget": true,
-      "main_km": 7.2,
-      "fixed_running_km": 10.8,
-      "recovery_seconds_total": 450
-    },
-    {
-      "type": "营课后恢复6可休",
-      "plan": 6.0,
-      "title": "11/25 营课后恢复6可休",
-      "workout_id": 1770416032
-    },
-    {
-      "type": "轻松E6—8可减",
-      "plan": 8.0,
-      "title": "11/26 只跑轻松E8｜可减6",
-      "workout_id": 1770416051
-    },
-    {
-      "type": "跑休",
-      "plan": 0.0,
-      "title": "11/27 跑休",
-      "workout_id": null,
-      "status": "rest_day"
-    },
-    {
-      "type": "轻松6—8或休",
-      "plan": 8.0,
-      "title": "11/28 轻松6—8或休｜不做强度",
-      "workout_id": null,
-      "status": "recovery_easy_or_rest_no_workout",
-      "plan_is_budget": true
-    },
-    {
-      "type": "恢复4—6可休",
-      "plan": 6.0,
-      "title": "11/29 营课后恢复6可休",
-      "workout_id": 1770416091
-    }
-  ],
-  "2026-11-30": [
-    {
-      "type": "轻松5可休",
-      "plan": 5.0,
-      "title": "11/30 轻松5可休",
-      "workout_id": 1776584979
-    },
-    {
-      "type": "轻松E5",
-      "plan": 5.0,
-      "title": "12/01 轻松E5",
-      "workout_id": 1776585026
-    },
-    {
-      "type": "条件马配唤醒2×1km",
-      "plan": 7.0,
-      "title": "12/02 条件马配2x1km｜总7km",
-      "workout_id": 1776585053
-    },
-    {
-      "type": "跑休",
-      "plan": 0.0,
-      "title": "12/03 跑休",
-      "workout_id": null,
-      "status": "rest_day"
-    },
-    {
-      "type": "轻松E4",
-      "plan": 4.0,
-      "title": "12/04 轻松E4",
-      "workout_id": 1776585070
-    },
-    {
-      "type": "默认跑休｜可选极轻松",
-      "plan": 0.0,
-      "title": "12/05 默认休｜可选极轻松2—3km",
-      "workout_id": null,
-      "status": "default_rest_optional_easy"
-    },
-    {
-      "type": "2026上海马拉松正赛",
-      "plan": 42.195,
-      "title": "12/06 上海马拉松｜建议2:55档",
-      "workout_id": null,
-      "status": "race_not_a_garmin_workout",
-      "is_race": true
-    }
-  ],
   "2026-12-28": [
     {
       "type": "12-28 轻松有氧定标",
@@ -895,6 +795,106 @@
       "title": "11/22 跑休｜长课后吸收",
       "workout_id": null,
       "status": "rest_after_actual_long_run"
+    }
+  ],
+  "2026-11-23": [
+    {
+      "type": "轻松恢复4可休",
+      "plan": 4.0,
+      "title": "11/23 轻松恢复4可休",
+      "workout_id": 1770416003
+    },
+    {
+      "type": "上马B组6×1200｜走90秒",
+      "plan": 12.0,
+      "title": "11/24 上马B组 1200x6｜走90秒",
+      "workout_id": 1771620151,
+      "status": "camp_B_workout_scheduled_check_recovery",
+      "plan_is_budget": true,
+      "main_km": 7.2,
+      "fixed_running_km": 10.8,
+      "recovery_seconds_total": 450
+    },
+    {
+      "type": "营课后恢复6可休",
+      "plan": 6.0,
+      "title": "11/25 营课后恢复6可休",
+      "workout_id": 1770416032
+    },
+    {
+      "type": "轻松E6—8可减",
+      "plan": 8.0,
+      "title": "11/26 只跑轻松E8｜可减6",
+      "workout_id": 1770416051
+    },
+    {
+      "type": "跑休",
+      "plan": 0.0,
+      "title": "11/27 跑休",
+      "workout_id": null,
+      "status": "rest_day"
+    },
+    {
+      "type": "轻松6—8或休",
+      "plan": 8.0,
+      "title": "11/28 轻松6—8或休｜不做强度",
+      "workout_id": null,
+      "status": "recovery_easy_or_rest_no_workout",
+      "plan_is_budget": true
+    },
+    {
+      "type": "恢复4—6可休",
+      "plan": 6.0,
+      "title": "11/29 营课后恢复6可休",
+      "workout_id": 1770416091
+    }
+  ],
+  "2026-11-30": [
+    {
+      "type": "轻松5可休",
+      "plan": 5.0,
+      "title": "11/30 轻松5可休",
+      "workout_id": 1776584979
+    },
+    {
+      "type": "轻松E5",
+      "plan": 5.0,
+      "title": "12/01 轻松E5",
+      "workout_id": 1776585026
+    },
+    {
+      "type": "条件马配唤醒2×1km",
+      "plan": 7.0,
+      "title": "12/02 条件马配2x1km｜总7km",
+      "workout_id": 1776585053
+    },
+    {
+      "type": "跑休",
+      "plan": 0.0,
+      "title": "12/03 跑休",
+      "workout_id": null,
+      "status": "rest_day"
+    },
+    {
+      "type": "轻松E4",
+      "plan": 4.0,
+      "title": "12/04 轻松E4",
+      "workout_id": 1776585070
+    },
+    {
+      "type": "默认跑休｜可选极轻松",
+      "plan": 0.0,
+      "title": "12/05 默认休｜可选极轻松2—3km",
+      "workout_id": null,
+      "status": "default_rest_optional_easy"
+    },
+    {
+      "type": "2026上海马拉松正赛",
+      "plan": 42.195,
+      "title": "12/06 上海马拉松｜建议2:55档",
+      "workout_id": null,
+      "status": "race_not_a_garmin_workout",
+      "is_race": true
     }
   ]
 }
