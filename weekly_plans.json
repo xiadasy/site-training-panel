@@ -25,33 +25,38 @@
       "title": "01-01 有氧大步5×20秒",
       "workout_id": 1805585434
     },
-    null,
     {
-      "type": "01-03 长距离18K",
-      "plan": 18.0,
-      "title": "01-03 长距离18K",
-      "workout_id": 1805585539
+      "type": "渐进长距离",
+      "plan": 26.0,
+      "title": "渐进长距离 26km · TigerRun",
+      "workout_id": 1811468556
+    },
+    {
+      "type": "真恢复跑",
+      "plan": 11.0,
+      "title": "真恢复跑 11km · TigerRun",
+      "workout_id": 1811470696
     }
   ],
   "2027-01-04": [
     null,
     {
-      "type": "01-05 轻松有氧10K",
+      "type": "次阈值 Sub-T",
+      "plan": 12.0,
+      "title": "次阈值 Sub-T 12km · TigerRun",
+      "workout_id": 1811497262
+    },
+    {
+      "type": "稳态中长 MLR",
+      "plan": 14.0,
+      "title": "稳态中长 MLR 14km · TigerRun",
+      "workout_id": 1811497266
+    },
+    {
+      "type": "真恢复跑",
       "plan": 10.0,
-      "title": "01-05 轻松有氧10K",
-      "workout_id": 1805586183
-    },
-    {
-      "type": "01-06 门槛巡航4×6",
-      "plan": 12.5,
-      "title": "01-06 门槛巡航4×6",
-      "workout_id": 1805586224
-    },
-    {
-      "type": "01-07 真轻松恢复",
-      "plan": 8.5,
-      "title": "01-07 真轻松恢复",
-      "workout_id": 1805586298
+      "title": "真恢复跑 10km · TigerRun",
+      "workout_id": 1811497272
     },
     {
       "type": "01-08 有氧大步6×20秒",
